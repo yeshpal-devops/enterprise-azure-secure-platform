@@ -1,7 +1,10 @@
 # Enterprise Azure Secure Platform — hub/spoke foundation
 
-**Portfolio reference lab · standalone repository · sandbox only**
+![Secure Azure Hub & Spoke — reference architecture](docs/engineering-architecture.svg)
 
+[Engineering design notes](docs/engineering-notes.md) · [Repository files](https://github.com/yeshpal-devops/enterprise-azure-secure-platform)
+
+**Portfolio reference lab · standalone repository · sandbox only**
 
 This isolated Terraform lab models a dedicated hub and workload spoke, bidirectional peering, scoped inbound HTTPS, disabled implicit outbound access, and centralized Log Analytics. The earlier [private storage example](https://github.com/yeshpal-devops/azure-private-storage-foundation) complements this design; it is not automatically deployed here. No live cloud deployment is claimed.
 
@@ -40,6 +43,8 @@ No Azure Firewall, UDR egress routing, gateway transit, AKS, Azure Policy, DNS f
 
 ## Repository layout
 
+- `docs/engineering-architecture.svg` — architecture visual.
+- `docs/engineering-notes.md` — design, boundaries and verification.
 - `main.tf`
 - `tests/network.tftest.hcl`
 - `.github/workflows/verify.yml` — validation-only CI, no cloud credentials or deployment.
